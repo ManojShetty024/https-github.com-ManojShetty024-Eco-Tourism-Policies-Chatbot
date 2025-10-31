@@ -1,0 +1,7 @@
+{
+  "name": "Karnataka Eco-Tourism Chatbot",
+  "description": "An interactive chatbot that explains eco-tourism policies with a focus on Karnataka's beautiful destinations. The app provides information in both English and Kannada.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
